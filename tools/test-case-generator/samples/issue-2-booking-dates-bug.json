@@ -1,0 +1,6 @@
+{
+  "number": 2,
+  "title": "Bug: booking API accepts a checkout date before the check-in date",
+  "html_url": "https://github.com/themohamedaber/qa-automation-portfolio/blob/main/tools/test-case-generator/samples/issue-2-booking-dates-bug.json",
+  "body": "### Description\n`POST /booking` creates a booking even when `bookingdates.checkout` is earlier than `bookingdates.checkin`. The same happens with `PUT /booking/:id` and `PATCH /booking/:id`.\n\n### Steps to reproduce\n1. `POST /booking` with `\"bookingdates\": { \"checkin\": \"2027-03-10\", \"checkout\": \"2027-03-05\" }` and all other fields valid.\n\n### Actual result\n`200 OK` and a booking id is returned. The booking can be fetched with the impossible dates.\n\n### Expected result\nThe API rejects the request with `400 Bad Request` and a message that explains the checkout date must be after the check-in date. No booking is created or changed.\n\n### Notes\nA same-day booking (checkout equal to check-in) should also be rejected, because a booking must be at least one night."
+}

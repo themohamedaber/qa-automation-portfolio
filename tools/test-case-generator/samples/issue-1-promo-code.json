@@ -1,0 +1,6 @@
+{
+  "number": 1,
+  "title": "Feature: apply a promo code during checkout",
+  "html_url": "https://github.com/themohamedaber/qa-automation-portfolio/blob/main/tools/test-case-generator/samples/issue-1-promo-code.json",
+  "body": "As a shopper on the Swag Labs store, I want to enter a promo code on the checkout overview page so that I get a discount on my order.\n\n### Acceptance criteria\n- A \"Promo code\" field and an \"Apply\" button appear on the Checkout: Overview page, above the price summary.\n- Valid codes: `SAVE10` (10% off the item total) and `FREESHIP` (no discount on items; shown as a confirmation message only).\n- The discount is applied to the item total before tax. Tax (8%) is calculated on the discounted amount.\n- Codes are case-insensitive and surrounding spaces are ignored.\n- An invalid or expired code shows the error \"This promo code is not valid\" and the totals do not change.\n- Only one code can be active per order. Applying a second code replaces the first.\n- The applied code and the discount line are shown on the order confirmation."
+}
