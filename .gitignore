@@ -11,3 +11,6 @@ playwright/.cache/
 .DS_Store
 .vscode/
 .idea/
+
+# k6 output
+perf/results/
