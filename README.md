@@ -1,5 +1,9 @@
 # QA Automation Portfolio
 
+[![CI](https://github.com/themohamedaber/qa-automation-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/themohamedaber/qa-automation-portfolio/actions/workflows/ci.yml)
+[![k6 performance test](https://github.com/themohamedaber/qa-automation-portfolio/actions/workflows/k6.yml/badge.svg)](https://github.com/themohamedaber/qa-automation-portfolio/actions/workflows/k6.yml)
+[![Playwright report](https://img.shields.io/badge/Playwright_report-live-2EAD33?logo=playwright)](https://themohamedaber.github.io/qa-automation-portfolio/)
+
 > The full README (overview, architecture, how to run everything) is written in a later phase.
 
 ## Performance testing with k6
